@@ -3,7 +3,7 @@
   "source": "Railway GraphQL deployment metadata (scheduled)",
   "project": "tranquil-trust",
   "environment": "project-wide (not production-filtered)",
-  "captured_at": "2026-12-13T02:09:17.347703+00:00",
+  "captured_at": "2026-12-13T16:22:08.000297+00:00",
   "services": [
     {
       "name": "PIPER-Trainer",
