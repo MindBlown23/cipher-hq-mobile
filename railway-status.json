@@ -3,35 +3,14 @@
   "source": "Railway GraphQL deployment metadata (scheduled)",
   "project": "tranquil-trust",
   "environment": "project-wide (not production-filtered)",
-  "captured_at": "2026-12-31T02:05:09.813104+00:00",
+  "captured_at": "2026-12-31T09:41:39.114463+00:00",
   "services": [
-    {
-      "name": "PIPER-Trainer",
-      "repository": null,
-      "branch": null,
-      "deployment_status": "UNKNOWN",
-      "deployed_at": null
-    },
     {
       "name": "Cipher-hq",
       "repository": null,
       "branch": null,
       "deployment_status": "REMOVED",
       "deployed_at": "2026-11-16T02:48:14.938Z"
-    },
-    {
-      "name": "PIPER-Research-Only",
-      "repository": null,
-      "branch": null,
-      "deployment_status": "REMOVED",
-      "deployed_at": "2026-12-05T19:20:32.269Z"
-    },
-    {
-      "name": "OANDA-FX-Practice",
-      "repository": null,
-      "branch": null,
-      "deployment_status": "REMOVED",
-      "deployed_at": "2026-11-14T02:50:39.288Z"
     },
     {
       "name": "CIPHER-Ads-SCOUT",
