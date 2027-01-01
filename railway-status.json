@@ -3,7 +3,7 @@
   "source": "Railway GraphQL deployment metadata (scheduled)",
   "project": "tranquil-trust",
   "environment": "project-wide (not production-filtered)",
-  "captured_at": "2027-01-01T12:01:48.367137+00:00",
+  "captured_at": "2027-01-01T20:13:16.212411+00:00",
   "services": [
     {
       "name": "Cipher-hq",
